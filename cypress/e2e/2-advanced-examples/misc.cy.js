@@ -6,7 +6,9 @@ context('Misc', () => {
   })
 
   it('.end() - end the command chain', () => {
-    // https://on.cypress.io/end
+    cy.get('.misc-form').find('#name').end()
+    cy.get('#description').should('exist')
+  })
 
     // cy.end is useful when you want to end a chain of commands
     // and force Cypress to re-query from the root element
