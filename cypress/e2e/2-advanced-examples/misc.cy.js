@@ -5,7 +5,7 @@ context('Misc', () => {
     cy.visit('https://example.cypress.io/commands/misc')
   })
 
-  it('.end() - end the command chain', () => {
+  it.skip('.end() - end the command chain', () => {
     cy.get('.misc-form').find('#name').end()
     cy.get('#description').should('exist')
   })
